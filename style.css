@@ -1,0 +1,16 @@
+body {
+  font-family: Arial;
+  background-color: #fff4e6;
+}
+
+.dark-mode {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+}
